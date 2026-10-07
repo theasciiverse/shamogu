@@ -60,7 +60,9 @@ command:
 This will install the [gruid-sdl](https://codeberg.org/anaseto/gruid-sdl) Go
 bindings for SDL2. You need to install
 [SDL2](https://wiki.libsdl.org/SDL2/Installation) first (notice you need SDL2,
-not SDL3).
+not SDL3). A C compiler (like gcc or clang) is required, too. For example, on
+Debian GNU/Linux you'd want to install packages `libsdl2-dev`, `gcc`,
+`golang-go`.
 
 You should now have a working `shamogu` executable in the current directory.
 Use the `-help` option for command-line usage. For example, `-F` launches the

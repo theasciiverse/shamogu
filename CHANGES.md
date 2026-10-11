@@ -1,3 +1,12 @@
+# v? ?
+
+UI, graphics, QoL:
+
+* Now the game can be built with SDL3 by providing the `sdl3` build flag
+  instead of with SDL2 by using `sdl` or the new equivalent `sdl2`.
+  Functionally they are basically the same, so use whatever is already
+  installed in your system (typically SDL2, which is more well-tested).
+
 # v1.6.0 2026-09-24
 
 This release is a significant one, with a new challenge expansion, new rare

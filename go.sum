@@ -1,9 +1,9 @@
-codeberg.org/anaseto/gruid v0.27.0 h1:4YZRjma1oBOmEnv/yWxNIXfG9Pf00LEjTEiUmkIdv0M=
-codeberg.org/anaseto/gruid v0.27.0/go.mod h1:3wznR6TXEiDqoWoxHk00Z3dWqXMHO5Kmn/Qu3SA6wjQ=
+codeberg.org/anaseto/gruid v0.28.0 h1:on35cKm8XECIPlG4VrvQBhI/9B3AZgXHe4Wy8uA2vk8=
+codeberg.org/anaseto/gruid v0.28.0/go.mod h1:3wznR6TXEiDqoWoxHk00Z3dWqXMHO5Kmn/Qu3SA6wjQ=
 codeberg.org/anaseto/gruid-js v0.5.0 h1:1A2OSbZtCWBnoZboueYswX9RH1EP/njCrKm2/59oa1M=
 codeberg.org/anaseto/gruid-js v0.5.0/go.mod h1:Boj8M6jAcIo+T+j5VoMnHZRUDpH9jOM9jgiAyE5R21M=
-codeberg.org/anaseto/gruid-sdl v0.10.1 h1:LM+vmeBAQ+m1PY7Ro3VU/jeST2H2MIADGgq/0FtpGjY=
-codeberg.org/anaseto/gruid-sdl v0.10.1/go.mod h1:yOYGK+U3TBek4dSdnaEFvvmXX3csj/OBEDLft70R/RQ=
+codeberg.org/anaseto/gruid-sdl v0.11.0 h1:XWx+2XKOZGGiuqAy5lV+WNv44iDdiBF6WYe7HOo/NaE=
+codeberg.org/anaseto/gruid-sdl v0.11.0/go.mod h1:sSF36ogattGxKTZLL5NFZXTCW8wHuyVM3mwKlT+evk0=
 codeberg.org/anaseto/gruid-tcell v0.5.0 h1:GqeBlUy/C854eKUzCERUehS9/YBPlXUscZs+PCLtqOU=
 codeberg.org/anaseto/gruid-tcell v0.5.0/go.mod h1:oAaFBRswqbxLVhbt1zUpNZmyoCY9HlXS0uz71kjyGR8=
 github.com/gdamore/encoding v1.0.1 h1:YzKZckdBL6jVt2Gc+5p82qhrGiqMdG/eNs6Wy0u3Uhw=

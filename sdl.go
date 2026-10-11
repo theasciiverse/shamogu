@@ -1,4 +1,4 @@
-//go:build sdl
+//go:build sdl || sdl2 || sdl3
 
 package main
 

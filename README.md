@@ -50,17 +50,19 @@ the tiles build. Otherwise, configuring your terminal to use the same colors is
 recommended, but other color schemes may look nice too. As a last resort,
 option `-x` may produce good enough colors as well.
 
-### SDL2 (Tiles or ASCII)
+### SDL (Tiles or ASCII)
 
 You can build a graphical version depending on SDL2 by using the following
 command:
 
-	go build -tags sdl
+	go build -tags sdl2
 
 This will install the [gruid-sdl](https://codeberg.org/anaseto/gruid-sdl) Go
 bindings for SDL2. You need to install
-[SDL2](https://wiki.libsdl.org/SDL2/Installation) first (notice you need SDL2,
-not SDL3).
+[SDL2](https://wiki.libsdl.org/SDL2/Installation) first. If you want
+[SDL3](https://wiki.libsdl.org/SDL3/Installation), use `-tags sdl3` instead.
+A C compiler, like gcc or clang, is required, too. For example, on Debian
+GNU/Linux you'd want to install packages `libsdl2-dev`, `gcc`, `golang-go`.
 
 You should now have a working `shamogu` executable in the current directory.
 Use the `-help` option for command-line usage. For example, `-F` launches the

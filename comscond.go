@@ -260,6 +260,11 @@ func (eff EffectWarpingBean) Apply(g *Game) bool {
 		pa.HP = max(min(3, pa.HP), pa.HP-pa.HPBonus())
 	}
 	for i := range pa.Statuses {
+		if Status(i) == StatusGluttony {
+			// We don't clear Gluttony, as it's a special status
+			// that's already cleared after eating.
+			continue
+		}
 		pa.Statuses[i] = 0
 	}
 	var hpstr string

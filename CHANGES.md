@@ -1,3 +1,20 @@
+# v? ?
+
+UI, graphics, QoL:
+
+* Now the game can be built with SDL3 by providing the `sdl3` build flag
+  instead of with SDL2 by using `sdl` or the new equivalent `sdl2`.
+  Functionally they are basically the same, so use whatever is already
+  installed in your system (typically SDL2, which is more well-tested).
+
+Fixes:
+
+* Eating a warping bean with the Bear while Gluttony is on no longer renews
+  Gluttony's duration. Technically, Gluttony was cleared early while eating, so
+  you naturally got renewed Gluttony again after eating, but that edge-case
+  wasn't very intuitive, as it forced the player to eat 3 comestibles in a row
+  when the warping bean was eaten as the second one.
+
 # v1.6.0 2026-09-24
 
 This release is a significant one, with a new challenge expansion, new rare

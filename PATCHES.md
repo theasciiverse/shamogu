@@ -4,7 +4,8 @@ This is the Asciiverse packaging of
 [Shamanic Mountain Guardian (Shamogu)](https://codeberg.org/anaseto/shamogu)
 by anaseto (Yon) and contributors, a coffee-break roguelike in Go on the
 gruid library. Upstream is the `upstream` remote; this build is upstream's
-`v1.6.0` tag (2026-09-24). The `asciiverse` branch carries the changes
+`master` at 194ca4e (2026-10-13), its `v1.6.0` tag (2026-09-24) plus three
+commits, merged on 2026-12-06. The `asciiverse` branch carries the changes
 below, each small enough to offer upstream (UPSTREAM.md).
 
 We ship the terminal version only: tcell, the default build without tags.
